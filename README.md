@@ -6,7 +6,7 @@ Student: Catriona O'Sullivan
 Running Database is a Flask web application connected to a PostgreSQL database. It helps runners of all levels find a running program that suits their fitness, log their runs and browse running gear.
 
 ## Project Status
-The project is **complete** and has been submitted. Every new feature was built on its own branch and merged into `main`.
+The project is **complete**. Every new feature was built on its own branch and merged into `main`.
 
 ## Features
 | Page | Description |
