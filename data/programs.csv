@@ -1,20 +1,20 @@
-p1,Couch to 5K,Beginner,9,Run walk plan taking new runners from zero to 5km
-p2,5K Speed Builder,Intermediate,6,Interval sessions to improve your 5km time
-p3,10K Foundation,Beginner,10,Steady build up from 5km to 10km
-p4,10K Performance,Intermediate,8,Tempo and threshold work for a faster 10km
-p5,Half Marathon Intro,Intermediate,12,First 21km plan with one long run each week
-p6,Half Marathon Endurance,Advanced,12,Higher mileage plan for a half marathon PB
-p7,Marathon Base Builder,Intermediate,16,Builds the weekly mileage needed for a marathon
-p8,Marathon Mastery,Advanced,18,Full 42km plan with long runs and marathon pace work
-p9,Ultra 50K Starter,Advanced,20,Trail and back to back long runs for a first ultra
-p10,Heart Rate Zone Training,All Levels,6,Easy aerobic running using heart rate zones
-p11,Hill Repeats,Intermediate,4,Weekly hill sessions for strength and power
-p12,Recovery and Mobility,All Levels,4,Easy runs plus mobility to recover from a block
-p13,Trail Running Essentials,Beginner,6,Technique and confidence for off road running
-p14,Sub 20 5K Challenge,Advanced,8,Track sessions aimed at a sub 20 minute 5km
-p15,Sub 45 10K Challenge,Advanced,8,Pace focused plan for a sub 45 minute 10km
-p16,Return to Running,Beginner,6,Gentle plan for coming back after injury or a break
-p17,Run for Weight Loss,Beginner,10,Frequent easy runs to build fitness and burn calories
-p18,Running Over 50,Beginner,8,Joint friendly plan with extra rest days
-p19,Sprint and Agility,Intermediate,4,Short fast efforts and drills for speed
-p20,Winter Base Maintenance,All Levels,8,Keeps your fitness ticking over in the off season
+p1,Couch to 5K,Beginner,9,A gentle plan that builds from walking to running 5 km.
+p2,Beginner 10K Builder,Beginner,10,Takes new runners from 5 km to 10 km at an easy pace.
+p3,Walk Run Starter,Beginner,6,Mixes walking and running intervals to build confidence.
+p4,First Parkrun Prep,Beginner,4,Prepares you to complete your first parkrun.
+p5,Beginner Strength for Runners,Beginner,6,Simple bodyweight exercises to support your running.
+p6,10K Improver,Intermediate,8,Helps regular runners lower their 10 km time.
+p7,Half Marathon Ready,Intermediate,12,Builds endurance for a first half marathon.
+p8,Tempo Training Block,Intermediate,6,Weekly tempo runs to raise your threshold pace.
+p9,Hill Strength Program,Intermediate,8,Hill sessions that build leg power and good form.
+p10,Trail Running Intro,Intermediate,6,Teaches the skills needed to run safely on trails.
+p11,Sub 3 Hour Marathon,Advanced,16,High mileage plan for experienced marathoners chasing sub 3.
+p12,Ultra Marathon Foundations,Advanced,20,Long back to back runs to prepare for 50 km and beyond.
+p13,Speed and Intervals,Advanced,8,Track sessions to sharpen your 5 km and 10 km speed.
+p14,Advanced Half Marathon,Advanced,12,Race specific workouts for a fast half marathon.
+p15,Mountain Trail Challenge,Advanced,10,Steep climbs and technical descents for trail racers.
+p16,Core and Mobility for Runners,All Levels,4,Short routines to improve stability and reduce injury risk.
+p17,Recovery Week Plan,All Levels,2,Easy runs and rest days to help your body recover.
+p18,Winter Running Plan,All Levels,8,Keeps you running safely through the dark winter months.
+p19,Run Club Social Plan,All Levels,6,Relaxed group runs suitable for every ability.
+p20,Marathon Training Starter,All Levels,18,A flexible marathon plan that scales to your current fitness.
