@@ -3,22 +3,18 @@
 **INFO8021 DevOps Strategy and Automation – Final Project**
 Student: Catriona O'Sullivan
 
-Running Database is a Flask web application connected to a PostgreSQL database. It helps runners of all levels find a running program that suits their fitness, log their runs and browse running gear.
-
-## Project Status
-The project is **complete**. Every new feature was built on its own branch and merged into `main`.
+This is my Flask web application for Running Database, connected to a local PostgreSQL 18 database (running_db). Users can browse running training programs, log their runs, log in, and view running gear in the shop.
 
 ## Features
-| Page | Description |
-| --- | --- |
-| Home / About | Basic web service pages |
-| **Feature 1** – Find a Program | Filter the running programs by fitness level |
-| **Feature 2** – Shop | Browse running gear from the products table |
-| **Feature 3** – Login / Logout | Sign in with a hashed password stored in the users table |
-| **Feature 4** – Log a Run | Logged in users save a run and see their run history |
+- Home/About | Basic webpage
+- Feature 1: Find a Program | Filter the running programs by fitness level
+- Feature 2: Shop | Browse running gear from the products table
+- Feature 3: Login / Logout | Sign in with a hashed password stored in the users table
+- Feature 4: Log a Run | Logged in users save a run and see their run history
 
 ## Tech Stack
-- Python 3.12 / Flask 3.1 with Flask-WTF forms
+- Python 3.12
+- Flask 3.1 with Flask-WTF forms
 - PostgreSQL 18 with psycopg2
 - Werkzeug password hashing
 - pytest for automated testing
@@ -47,6 +43,10 @@ Create a `.env` file with `DB_USER`, `DB_PASSWORD` and `DATABASE`, then run:
 docker compose up --build
 ```
 
+### Test account
+Username: CatrionaRuns
+Password: Running2026
+
 ## Project Structure
 - `app/` – routes, forms, templates and stylesheet
 - `data/` – csv files and `init.sql` for the Docker database
@@ -54,5 +54,3 @@ docker compose up --build
 - `.github/workflows/pipeline.yml` – GitHub Actions pipeline
 - `Dockerfile` and `docker-compose.yml` – container set up
 
-## Contact
-Maintained by Catriona O'Sullivan – [catrionamos](https://github.com/catrionamos)
